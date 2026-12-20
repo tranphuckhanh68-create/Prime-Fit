@@ -4,9 +4,9 @@ Repo của app Prime Fit (iOS, khung 375 × 812). Hiện có design token: các 
 
 | Tệp | Dùng để |
 |---|---|
-| `design-tokens/tokens.json` | Nguồn gốc, giữ nguyên tên biến trong Figma. Sửa ở đây. |
-| `design-tokens/tokens.css` | Biến CSS, tự sinh từ `tokens.json`. Không sửa tay. |
-| `design-tokens/build.mjs` | Sinh lại `tokens.css` và báo lỗi nếu token trỏ sai. |
+| `tokens.json` | Nguồn gốc, giữ nguyên tên biến trong Figma. Sửa ở đây. |
+| `tokens.css` | Biến CSS, tự sinh từ `tokens.json`. Không sửa tay. |
+| `build.mjs` | Sinh lại `tokens.css` và báo lỗi nếu token trỏ sai. |
 
 ## Chọn token nào
 
@@ -26,7 +26,7 @@ Pink/100     →                                    badge/primary/bg-pink
 Khoảng cách dùng `gap & margin`, bo góc dùng `corner radius`, không dùng `root`. Chữ dùng cả kiểu chữ (ví dụ `.pf-body-14-medium`), không ghép lẻ cỡ chữ với chiều cao dòng.
 
 ```css
-@import './design-tokens/tokens.css';
+@import './tokens.css';
 
 .cta {
   background: var(--pf-button-primary-bg-default);
@@ -41,7 +41,7 @@ Mode **Dark** nằm ở bộ palette: mỗi dải màu đảo thứ tự (ví d�
 ## Cập nhật khi Figma đổi
 
 1. Sửa giá trị trong `tokens.json`.
-2. Chạy `node design-tokens/build.mjs` (không cần cài gói nào).
+2. Chạy `node build.mjs` (không cần cài gói nào).
 3. Sửa bảng dưới đây nếu thêm, xoá hoặc đổi giá trị token, rồi commit cả ba tệp.
 
 Cách viết trong `tokens.json`: `{palette.Pink.400}` là trỏ tới token khác. Màu có `$extensions.mix` là màu gốc nhân độ mờ, `$value` là kết quả đã tính. Giá trị Dark nằm ở `$extensions.modes.dark`, chỉ ghi khi khác Light.
