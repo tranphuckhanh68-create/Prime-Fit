@@ -1,0 +1,315 @@
+/* Tự sinh từ tokens.json bằng build.mjs. Đừng sửa tay. */
+:root {
+  /* palette */
+  --pf-green-100: #e8fff8;
+  --pf-green-200: #ddfff5;
+  --pf-green-300: #b9feeb;
+  --pf-green-400: #1cfdbd;
+  --pf-green-500: #19e4aa;
+  --pf-green-600: #16ca97;
+  --pf-green-700: #15be8e;
+  --pf-green-800: #119871;
+  --pf-green-900: #0d7255;
+  --pf-green-1000: #05281e;
+  --pf-red-100: #ffe6e6;
+  --pf-red-200: #ffd9d9;
+  --pf-red-300: #ffb0b0;
+  --pf-red-400: #ff0000;
+  --pf-red-500: #e60000;
+  --pf-red-600: #cc0000;
+  --pf-red-700: #bf0000;
+  --pf-red-800: #990000;
+  --pf-red-900: #730000;
+  --pf-red-1000: #270202;
+  --pf-yellow-100: #fff8e6;
+  --pf-yellow-200: #fff4d9;
+  --pf-yellow-300: #ffe9b0;
+  --pf-yellow-400: #ffb800;
+  --pf-yellow-500: #e6a600;
+  --pf-yellow-600: #cc9300;
+  --pf-yellow-700: #bf8a00;
+  --pf-yellow-800: #996e00;
+  --pf-yellow-900: #735300;
+  --pf-yellow-1000: #231a02;
+  --pf-blue-100: #ebf7fe;
+  --pf-blue-200: #e0f3fe;
+  --pf-blue-300: #c0e7fd;
+  --pf-blue-400: #33b1f8;
+  --pf-blue-500: #2e9fdf;
+  --pf-blue-600: #298ec6;
+  --pf-blue-700: #2685ba;
+  --pf-blue-800: #1f6a95;
+  --pf-blue-900: #175070;
+  --pf-blue-1000: #0d2f41;
+  --pf-neutral-0: #ffffff;
+  --pf-neutral-50: #f8f9fa;
+  --pf-neutral-100: #f3f4f7;
+  --pf-neutral-200: #e8e9ef;
+  --pf-neutral-300: #e2e4eb;
+  --pf-neutral-400: #a2a6b4;
+  --pf-neutral-500: #838899;
+  --pf-neutral-600: #73788b;
+  --pf-neutral-700: #49526a;
+  --pf-neutral-800: #303646;
+  --pf-neutral-900: #1d202a;
+  --pf-neutral-1000: #000000;
+  --pf-pink-100: #fee8f0;
+  --pf-pink-200: #fedce8;
+  --pf-pink-300: #fdb7cf;
+  --pf-pink-400: #f81865;
+  --pf-pink-500: #df165b;
+  --pf-pink-600: #c61351;
+  --pf-pink-700: #ba124c;
+  --pf-pink-800: #950e3d;
+  --pf-pink-900: #700b2d;
+  --pf-pink-1000: #360616;
+
+  /* dimension */
+  --pf-root-0: 0px;
+  --pf-root-1: 1px;
+  --pf-root-2: 2px;
+  --pf-root-4: 4px;
+  --pf-root-6: 6px;
+  --pf-root-8: 8px;
+  --pf-root-10: 10px;
+  --pf-root-12: 12px;
+  --pf-root-14: 14px;
+  --pf-root-16: 16px;
+  --pf-root-20: 20px;
+  --pf-root-24: 24px;
+  --pf-root-28: 28px;
+  --pf-root-32: 32px;
+  --pf-root-40: 40px;
+  --pf-root-48: 48px;
+  --pf-root-56: 56px;
+  --pf-root-64: 64px;
+  --pf-corner-radius-2: var(--pf-root-2);
+  --pf-corner-radius-4: var(--pf-root-4);
+  --pf-corner-radius-6: var(--pf-root-6);
+  --pf-corner-radius-8: var(--pf-root-8);
+  --pf-gap-margin-2: var(--pf-root-2);
+  --pf-gap-margin-4: var(--pf-root-4);
+  --pf-gap-margin-8: var(--pf-root-8);
+  --pf-gap-margin-12: var(--pf-root-12);
+  --pf-gap-margin-16: var(--pf-root-16);
+  --pf-gap-margin-24: var(--pf-root-24);
+  --pf-gap-margin-32: var(--pf-root-32);
+  --pf-border-1: var(--pf-root-1);
+  --pf-border-2: var(--pf-root-2);
+  --pf-opacity-8: 0.08;
+  --pf-opacity-16: 0.16;
+  --pf-opacity-24: 0.24;
+  --pf-opacity-32: 0.32;
+  --pf-opacity-40: 0.4;
+  --pf-opacity-48: 0.48;
+  --pf-opacity-56: 0.56;
+  --pf-opacity-64: 0.64;
+
+  /* typography */
+  --pf-font-size-8: var(--pf-root-8);
+  --pf-font-size-10: var(--pf-root-10);
+  --pf-font-size-12: var(--pf-root-12);
+  --pf-font-size-14: var(--pf-root-14);
+  --pf-font-size-16: var(--pf-root-16);
+  --pf-font-size-20: var(--pf-root-20);
+  --pf-font-size-24: var(--pf-root-24);
+  --pf-font-size-32: var(--pf-root-32);
+  --pf-font-size-48: var(--pf-root-48);
+  --pf-font-size-64: var(--pf-root-64);
+  --pf-line-heigt-font-family: Inter;
+  --pf-line-heigt-fw-regular: 400;
+  --pf-line-heigt-fw-bold: 700;
+  --pf-line-heigt-fw-medium: 500;
+  --pf-line-heigt-fw-exb: 800;
+  --pf-line-heigt-fw-bold-italic: 700;
+  --pf-font-inter-font-family: Inter;
+  --pf-font-inter-fw-regular: 400;
+  --pf-font-inter-fw-bold: 700;
+  --pf-font-inter-fw-medium: 500;
+  --pf-font-inter-fw-exb: 800;
+  --pf-font-inter-fw-bold-italic: 700;
+
+  /* semantic */
+  --pf-surface-color-neutral-canvas: var(--pf-neutral-0);
+  --pf-surface-color-neutral-base: var(--pf-neutral-50);
+  --pf-surface-color-neutral-default: var(--pf-neutral-100);
+  --pf-surface-color-neutral-inverse: var(--pf-neutral-0);
+  --pf-surface-color-neutral-overlay: #ffffff14;
+  --pf-surface-color-alpha-light-primary: #f3f4f77a;
+  --pf-surface-color-alpha-dark-16: #e8e9ef29;
+  --pf-surface-color-alpha-dark-8: #e2e4eb80;
+  --pf-surface-color-brand-primary: var(--pf-pink-400);
+  --pf-surface-color-brand-second: var(--pf-green-600);
+  --pf-text-primary-h1: var(--pf-neutral-900);
+  --pf-text-primary-h3: var(--pf-neutral-500);
+  --pf-text-primary-h2: var(--pf-neutral-700);
+  --pf-text-primary-h4: var(--pf-neutral-0);
+  --pf-text-second-primary: var(--pf-pink-400);
+  --pf-text-second-second: var(--pf-green-600);
+  --pf-icon-primary-primary: var(--pf-neutral-900);
+  --pf-icon-primary-inverse: var(--pf-neutral-100);
+  --pf-icon-primary-tertiary: var(--pf-neutral-500);
+  --pf-icon-primary-accent: var(--pf-neutral-0);
+  --pf-icon-primary-hilight: var(--pf-pink-400);
+  --pf-icon-primary-second: var(--pf-neutral-700);
+  --pf-border-primary: var(--pf-green-600);
+  --pf-border-second: var(--pf-pink-400);
+  --pf-border-tertiary: var(--pf-neutral-0);
+  --pf-border-inverse: var(--pf-neutral-900);
+  --pf-border-subtle: var(--pf-neutral-900);
+  --pf-badge-primary-text-tertiary: var(--pf-yellow-400);
+  --pf-badge-primary-text-primary: var(--pf-text-second-primary);
+  --pf-badge-primary-text-second: var(--pf-text-second-second);
+  --pf-badge-primary-text-focus: var(--pf-blue-400);
+  --pf-badge-primary-text-disable: var(--pf-neutral-700);
+  --pf-badge-primary-text-error: var(--pf-red-400);
+  --pf-badge-second-bg: var(--pf-red-400);
+  --pf-status-success: var(--pf-green-600);
+  --pf-status-error: var(--pf-red-400);
+  --pf-status-focus: var(--pf-blue-500);
+  --pf-status-warning: var(--pf-yellow-400);
+  --pf-status-neutral: var(--pf-neutral-500);
+  --pf-button-primary-bg-default: var(--pf-pink-400);
+  --pf-button-primary-bg-accent: var(--pf-pink-500);
+  --pf-button-primary-text-neutral: var(--pf-neutral-0);
+  --pf-button-primary-border-default: var(--pf-pink-400);
+  --pf-button-primary-text-primary: var(--pf-pink-400);
+  --pf-button-second-bg-default: var(--pf-green-600);
+  --pf-button-second-bg-accent: var(--pf-green-700);
+  --pf-button-second-text-neutral: var(--pf-neutral-0);
+  --pf-button-second-text-primary: var(--pf-green-600);
+  --pf-button-second-border-default: var(--pf-green-600);
+  --pf-button-neutral-bg-default: var(--pf-neutral-200);
+  --pf-button-neutral-bg-accent: var(--pf-neutral-100);
+  --pf-button-neutral-text-default: var(--pf-neutral-900);
+  --pf-button-neutral-border-default: var(--pf-neutral-300);
+
+  /* component */
+  --pf-input-placeholder: var(--pf-font-size-12);
+  --pf-input-title: var(--pf-font-size-12);
+  --pf-input-note: var(--pf-font-size-10);
+  --pf-input-bg-default: var(--pf-neutral-100);
+  --pf-input-fw-title: 500;
+  --pf-input-fw-placeholder: 400;
+  --pf-badge-primary-bg-pink: var(--pf-pink-100);
+  --pf-badge-primary-text-pink: var(--pf-pink-400);
+  --pf-badge-primary-bg-green: var(--pf-green-100);
+  --pf-badge-primary-text-green: var(--pf-green-600);
+  --pf-badge-primary-bg-blue: var(--pf-blue-100);
+  --pf-badge-primary-text-blue: var(--pf-blue-500);
+  --pf-toats-mess-bg: #f3f4f780;
+  --pf-toats-mess-text-success: var(--pf-status-success);
+  --pf-toats-mess-text-error: var(--pf-status-error);
+  --pf-toats-mess-text-infor: var(--pf-status-focus);
+  --pf-toats-mess-text-normal: var(--pf-text-primary-h1);
+  --pf-toats-mess-text-description: var(--pf-text-primary-h2);
+  --pf-dropdown-size-placeholder: var(--pf-font-size-12);
+  --pf-dropdown-size-title: var(--pf-font-size-12);
+  --pf-dropdown-size-note: var(--pf-font-size-10);
+  --pf-dropdown-bg-default: #1d202a08;
+  --pf-dropdown-fw-title: 500;
+  --pf-dropdown-bg-focus: #1d202a0d;
+  --pf-dropdown-fw-placeholder: 500;
+}
+
+/* Mode Dark: đặt data-theme="dark" trên <html>. Palette đảo dải màu, semantic và component tự đổi theo. */
+[data-theme="dark"] {
+  --pf-green-100: #05281e;
+  --pf-green-200: #0d7255;
+  --pf-green-300: #119871;
+  --pf-green-400: #15be8e;
+  --pf-green-500: #16ca97;
+  --pf-green-600: #19e4aa;
+  --pf-green-700: #1cfdbd;
+  --pf-green-800: #b9feeb;
+  --pf-green-900: #ddfff5;
+  --pf-green-1000: #e8fff8;
+  --pf-red-100: #270202;
+  --pf-red-200: #730000;
+  --pf-red-300: #990000;
+  --pf-red-400: #bf0000;
+  --pf-red-500: #cc0000;
+  --pf-red-600: #e60000;
+  --pf-red-700: #ff0000;
+  --pf-red-800: #ffb0b0;
+  --pf-red-900: #ffd9d9;
+  --pf-red-1000: #ffe6e6;
+  --pf-yellow-100: #231a02;
+  --pf-yellow-200: #735300;
+  --pf-yellow-300: #996e00;
+  --pf-yellow-400: #cc9300;
+  --pf-yellow-500: #bf8a00;
+  --pf-yellow-600: #e6a600;
+  --pf-yellow-700: #ffb800;
+  --pf-yellow-800: #ffe9b0;
+  --pf-yellow-900: #fff4d9;
+  --pf-yellow-1000: #fff8e6;
+  --pf-blue-100: #0d2f41;
+  --pf-blue-200: #175070;
+  --pf-blue-300: #1f6a95;
+  --pf-blue-400: #2685ba;
+  --pf-blue-500: #298ec6;
+  --pf-blue-600: #2e9fdf;
+  --pf-blue-700: #33b1f8;
+  --pf-blue-800: #c0e7fd;
+  --pf-blue-900: #e0f3fe;
+  --pf-blue-1000: #ebf7fe;
+  --pf-neutral-0: #000000;
+  --pf-neutral-50: #1d202a;
+  --pf-neutral-100: #303646;
+  --pf-neutral-200: #49526a;
+  --pf-neutral-300: #73788b;
+  --pf-neutral-400: #838899;
+  --pf-neutral-500: #a2a6b4;
+  --pf-neutral-600: #e2e4eb;
+  --pf-neutral-700: #e8e9ef;
+  --pf-neutral-800: #f3f4f7;
+  --pf-neutral-900: #f8f9fa;
+  --pf-neutral-1000: #ffffff;
+  --pf-pink-100: #360616;
+  --pf-pink-200: #700b2d;
+  --pf-pink-300: #950e3d;
+  --pf-pink-400: #ba124c;
+  --pf-pink-500: #c61351;
+  --pf-pink-600: #df165b;
+  --pf-pink-700: #f81865;
+  --pf-pink-800: #fdb7cf;
+  --pf-pink-900: #fedce8;
+  --pf-pink-1000: #fee8f0;
+  --pf-surface-color-neutral-overlay: #00000014;
+  --pf-surface-color-alpha-light-primary: #3036467a;
+  --pf-surface-color-alpha-dark-16: #49526a29;
+  --pf-surface-color-alpha-dark-8: #73788b80;
+  --pf-toats-mess-bg: #30364680;
+  --pf-dropdown-bg-default: #f8f9fa08;
+  --pf-dropdown-bg-focus: #f8f9fa0d;
+}
+
+/* text-style, effect */
+.pf-headline-32-bold { font: 700 32px/140% "Roboto Condensed"; letter-spacing: 0px; }
+.pf-headline-48-bold { font: 700 48px/140% Inter; letter-spacing: 0px; }
+.pf-headline-64-bold { font: 700 64px/140% Inter; letter-spacing: 0px; }
+.pf-body-10-medium { font: 500 10px/140% "Roboto Condensed"; letter-spacing: 0px; }
+.pf-body-10-regular { font: 400 10px/140% Inter; letter-spacing: 0px; }
+.pf-body-12-medium { font: 500 12px/140% Inter; letter-spacing: 0px; }
+.pf-body-12-regular { font: 400 12px/140% Inter; letter-spacing: 0px; }
+.pf-body-14-medium { font: 500 14px/140% Inter; letter-spacing: 0px; }
+.pf-body-14-regular { font: 400 14px/140% Inter; letter-spacing: 0px; }
+.pf-body-16-medium { font: 500 16px/140% Inter; letter-spacing: 0px; }
+.pf-body-16-regular { font: 400 16px/140% Inter; letter-spacing: 0px; }
+.pf-token-button-12-medium { font: 500 12px/140% Inter; letter-spacing: 0px; }
+.pf-token-button-14-medium { font: 500 14px/140% Inter; letter-spacing: 0px; }
+.pf-token-button-16-medium { font: 500 16px/140% Inter; letter-spacing: 0px; }
+.pf-token-button-10-medium { font: 500 10px/150% Inter; letter-spacing: 0px; }
+.pf-token-link-14-regular { font: 400 14px/140% Inter; letter-spacing: 0px; }
+.pf-token-link-12-regular { font: 400 12px/140% Inter; letter-spacing: 0px; }
+.pf-token-link-16-regular { font: 400 16px/140% Inter; letter-spacing: 0px; }
+.pf-token-link-10-regular { font: 400 10px/140% Inter; letter-spacing: 0px; }
+.pf-effect-bg-blur-primary { backdrop-filter: blur(22.5px); }
+.pf-effect-dropdown-second { box-shadow: 0px 4px 10.6px 0px #0b071b0f; }
+.pf-effect-bg-blur-second { backdrop-filter: blur(7.5px); }
+.pf-effect-glass-primary { backdrop-filter: blur(14.5px); }
+.pf-effect-bg-blur-tertiary { backdrop-filter: blur(50px); }
+.pf-effect-glass-second { backdrop-filter: blur(4px); }
+.pf-effect-dropdown-button-primary { box-shadow: 0px 0px 8.2px 3px #ff5c7f40; }
+.pf-effect-dropdown-button-second { box-shadow: 0px 0px 8.2px 3px #5cffc640; }
